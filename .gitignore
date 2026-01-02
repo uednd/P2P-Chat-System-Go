@@ -1,0 +1,4 @@
+/.idea
+*.db
+chat_history.db
+downloads/
